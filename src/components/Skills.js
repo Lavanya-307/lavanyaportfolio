@@ -25,7 +25,7 @@ const Skills = () => {
 
       <div className="skills-container">
         <div className="skills-main-grid">
-          <div className="progress-skills-card">
+          <div className="progress-skills-card reveal zoom-in">
             <h3>Core Proficiency</h3>
             <div className="progress-bars">
               {technicalSkills.map((skill, index) => (
@@ -46,17 +46,17 @@ const Skills = () => {
           </div>
 
           <div className="other-skills-container">
-            <div className="tools-card">
+            <div className="tools-card reveal fade-up">
               <h3>Tools & Technologies</h3>
               <div className="tags-container">
                 {toolsAndOthers.map((tool, index) => (
                   <span key={index} className="skill-tag">{tool}</span>
                 ))}
               </div>
-              <Link to="/skills-details" className="view-more-btn">View Detailed Skillset →</Link>
+
             </div>
 
-            <div className="experience-highlights">
+            <div className="experience-highlights reveal fade-right">
               <div className="highlight-card">
                 <div className="highlight-icon">🚀</div>
                 <h4>Frontend Focus</h4>

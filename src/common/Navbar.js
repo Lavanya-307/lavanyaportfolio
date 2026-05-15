@@ -27,51 +27,51 @@ const Navbar = () => {
     return (
         <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
             <div className="nav-logo">
-                <Link to="/" onClick={() => setIsMenuOpen(false)}>
+                <a href="#hero" onClick={() => setIsMenuOpen(false)}>
                     <img src={logo} alt="Logo" />
-                </Link>
+                </a>
             </div>
 
             <ul className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
                 <li>
-                    <Link to="/" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+                    <a href="#hero" className="nav-link" onClick={() => setIsMenuOpen(false)}>
                         Home
-                    </Link>
+                    </a>
                 </li>
                 <li>
-                    <Link to="/about-details" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+                    <a href="#about" className="nav-link" onClick={() => setIsMenuOpen(false)}>
                         About
-                    </Link>
+                    </a>
                 </li>
                 <li>
-                    <Link to="/education-details" className="nav-link" onClick={() => setIsMenuOpen(false)}>
-                        Education
-                    </Link>
-                </li>
-                <li>
-                    <Link to="/skills-details" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+                    <a href="#skills" className="nav-link" onClick={() => setIsMenuOpen(false)}>
                         Skills
-                    </Link>
+                    </a>
                 </li>
                 <li>
-                    <Link to="/projects-details" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+                    <a href="#projects" className="nav-link" onClick={() => setIsMenuOpen(false)}>
                         Projects
-                    </Link>
+                    </a>
                 </li>
                 <li>
-                    <Link to="/experience-details" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+                    <a href="#experience" className="nav-link" onClick={() => setIsMenuOpen(false)}>
                         Experience
-                    </Link>
+                    </a>
+                </li>
+                <li>
+                    <a href="#education" className="nav-link" onClick={() => setIsMenuOpen(false)}>
+                        Education
+                    </a>
                 </li>
                 <li className="mobile-only">
-                    <Link to="/contact-details" className="contact-btn" onClick={() => setIsMenuOpen(false)}>
+                    <a href="#contact" className="contact-btn" onClick={() => setIsMenuOpen(false)}>
                         Contact Me
-                    </Link>
+                    </a>
                 </li>
             </ul>
 
             <div className="nav-actions">
-                <Link to="/contact-details" className="contact-btn">Contact Me</Link>
+                <a href="#contact" className="contact-btn">Contact Me</a>
                 <div className={`menu-toggle ${isMenuOpen ? 'open' : ''}`} onClick={toggleMenu}>
                     <span></span>
                     <span></span>

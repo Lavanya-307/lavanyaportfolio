@@ -28,7 +28,7 @@ const Education = () => {
 
       <div className="timeline-container">
         {education.map((edu, index) => (
-          <div key={index} className="timeline-item education">
+          <div key={index} className="timeline-item education reveal fade-right">
             <div className="timeline-dot"></div>
             <div className="timeline-date">{edu.period}</div>
             <div className="timeline-content">
@@ -37,9 +37,6 @@ const Education = () => {
               <p>{edu.description}</p>
               <div className="exp-footer">
                 <span className="type-tag">{edu.type}</span>
-                <Link to="/education-details" className="view-more-btn">
-                  Details →
-                </Link>
               </div>
             </div>
           </div>

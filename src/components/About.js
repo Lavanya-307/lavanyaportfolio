@@ -10,7 +10,7 @@ const About = () => {
       </div>
 
       <div className="about-container">
-        <div className="about-content">
+        <div className="about-content reveal fade-left">
           <div className="bio-card">
             <h3>Professional Summary</h3>
             <p>
@@ -18,7 +18,7 @@ const About = () => {
               Skilled in React.js, Node.js, and REST APIs, with proven expertise in building responsive UIs, 
               secure backends, and high-performing systems.
             </p>
-            <Link to="/about-details" className="view-more-btn">View Full Biography →</Link>
+
           </div>
 
           <div className="skills-grid">
@@ -41,7 +41,7 @@ const About = () => {
           </div>
         </div>
 
-        <div className="about-stats">
+        <div className="about-stats reveal fade-right">
           <div className="stat-card">
             <span className="stat-number">5+</span>
             <span className="stat-label">Years of Experience</span>

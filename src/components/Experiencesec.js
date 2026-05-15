@@ -28,7 +28,7 @@ const Experiencesec = () => {
 
       <div className="timeline-container">
         {experiences.map((exp, index) => (
-          <div key={index} className={`timeline-item ${exp.type.toLowerCase()}`}>
+          <div key={index} className={`timeline-item ${exp.type.toLowerCase()} reveal fade-left`}>
             <div className="timeline-dot"></div>
             <div className="timeline-date">{exp.period}</div>
             <div className="timeline-content">
@@ -37,12 +37,6 @@ const Experiencesec = () => {
               <p>{exp.description}</p>
               <div className="exp-footer">
                 <span className="type-tag">{exp.type}</span>
-                <Link
-                  to={exp.type === "Work" ? "/experience-details" : "/education-details"}
-                  className="view-more-btn"
-                >
-                  Details →
-                </Link>
               </div>
             </div>
           </div>

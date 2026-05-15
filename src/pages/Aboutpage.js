@@ -6,8 +6,8 @@ const Aboutpage = () => {
     <div className="page-container">
       <Link to="/" className="back-btn">← Back to Home</Link>
       <section className="detail-section">
-        <h1>About Me - Full Story</h1>
-        <div className="detail-content">
+        <h1 className="reveal fade-up">About Me - Full Story</h1>
+        <div className="detail-content reveal fade-left">
           <div className="detail-card">
             <h3>Who I Am</h3>
             <p>

@@ -9,7 +9,7 @@ const Contactsec = () => {
       </div>
 
       <div className="contact-container">
-        <div className="contact-info">
+        <div className="contact-info reveal fade-left">
           <h3>Let's collaborate on your next big idea!</h3>
           <p>I'm always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
           
@@ -31,7 +31,7 @@ const Contactsec = () => {
           </div>
         </div>
 
-        <div className="contact-form-container">
+        <div className="contact-form-container reveal zoom-in">
           <form className="contact-form" onSubmit={(e) => e.preventDefault()}>
             <div className="form-group">
               <input type="text" placeholder="Your Name" required />

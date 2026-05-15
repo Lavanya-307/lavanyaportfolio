@@ -1,5 +1,4 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
 import meatAppImg from '../asserts/meat_app.png';
 import saloonImg from '../asserts/saloon.png';
 import healthcareImg from '../asserts/healthcare.png';

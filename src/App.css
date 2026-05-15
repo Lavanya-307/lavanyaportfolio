@@ -1,0 +1,21 @@
+.App {
+  min-height: 100vh;
+}
+
+main {
+  padding-top: 80px; /* Space for fixed navbar */
+}
+
+section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1, h2 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  margin-bottom: 1rem;
+  background: var(--accent-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

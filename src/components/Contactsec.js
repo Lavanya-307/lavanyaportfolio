@@ -17,7 +17,7 @@ const Contactsec = () => {
             <div className="contact-item">
               <div className="icon">📧</div>
               <div className="text">
-                <span>Email</span>
+                <span>Email:</span>
                 <a href="mailto:lavanyapolnati7@gmail.com">lavanyapolnati7@gmail.com</a>
               </div>
             </div>

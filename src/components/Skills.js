@@ -46,7 +46,7 @@ const Skills = () => {
 
           <div className="other-skills-container">
             <div className="tools-card reveal fade-up">
-              <h3>Tools & Technologies</h3>
+              <h3>Tools & Technologies</h3><br/>
               <div className="tags-container">
                 {toolsAndOthers.map((tool, index) => (
                   <span key={index} className="skill-tag">{tool}</span>

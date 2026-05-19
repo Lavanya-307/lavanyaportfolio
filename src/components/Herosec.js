@@ -1,5 +1,5 @@
 import React from 'react';
-import heroImg from '../asserts/heroimg.avif';
+import heroImg from '../asserts/heroimg.png';
 import cvFile from '../asserts/KLJ7.pdf';
 
 const Herosec = () => {
